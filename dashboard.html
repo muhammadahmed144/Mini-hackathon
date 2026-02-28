@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Doctor Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="layout">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2>Clinic SaaS</h2>
+    <ul>
+      <li class="active">Dashboard</li>
+      <li>Appointments</li>
+      <li>Patients</li>
+      <li>Reports</li>
+      <button id="logout">Logout</button>
+    </ul>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main">
+    <div class="topbar">
+      <h1>Welcome Doctor 👨‍⚕️</h1>
+      <div class="profile">Dr. Ahmed</div>
+    </div>
+
+    <div class="stats">
+      <div class="card">
+        <h3>24</h3>
+        <p>Today's Appointments</p>
+      </div>
+
+      <div class="card">
+        <h3>120</h3>
+        <p>Total Patients</p>
+      </div>
+
+      <div class="card">
+        <h3>8</h3>
+        <p>Pending Reports</p>
+      </div>
+    </div>
+
+    <div class="recent">
+      <h2>Recent Appointments</h2>
+      <div class="table">
+        <div class="row header">
+          <span>Patient</span>
+          <span>Time</span>
+          <span>Status</span>
+        </div>
+
+        <div class="row">
+          <span>Ali Khan</span>
+          <span>10:00 AM</span>
+          <span class="badge success">Completed</span>
+        </div>
+
+        <div class="row">
+          <span>Hassan</span>
+          <span>12:30 PM</span>
+          <span class="badge pending">Pending</span>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+</div>
+<script type="module" src="dashboard.js"></script>
+</body>
+</html>
